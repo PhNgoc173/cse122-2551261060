@@ -1,57 +1,53 @@
 
-# Bài 13 - Đồng hồ điện tử thời gian thực (setInterval)
+# Bài 13: Đồng hồ điện tử thời gian thực
 
-## 1. Thông tin bài tập
+## 1. Giới thiệu
 
-- Môn học: Phát triển ứng dụng Web cơ bản.
-- Bài tập: Bài 13.
-- Công nghệ: HTML5, CSS3, JavaScript.
-- Tệp chính: `index.html`.
+Xây dựng đồng hồ điện tử hiển thị thời gian thực theo định dạng giờ:phút:giây (hh:mm:ss).
 
-## 2. Mô tả
+## 2. Chức năng
 
-Xây dựng trang đồng hồ điện tử hiển thị thời gian thực theo định dạng giờ:phút:giây, kết hợp lời chào theo thời gian trong ngày.
-
-## 3. Chức năng
-
-- Hiển thị giờ, phút và giây bằng 6 chữ số.
-- Hiển thị đồng hồ theo thời gian hệ thống.
-- Hai dấu hai chấm nhấp nháy.
+- Hiển thị giờ, phút và giây theo thời gian hệ thống.
+- Sử dụng ảnh GIF để hiển thị từng chữ số.
+- Sử dụng ảnh GIF làm dấu hai chấm ngăn cách.
 - Tự động cập nhật thời gian mỗi giây.
-- Hiển thị lời chào theo buổi sáng, chiều và tối.
-- Thiết kế chữ số LED 7 thanh bằng CSS.
+- Hiển thị lời chào theo thời gian trong ngày.
 
-## 4. Kiến thức sử dụng
+## 3. Công nghệ sử dụng
 
-- Đối tượng `Date`.
-- `setInterval()`.
-- `getHours()`.
-- `getMinutes()`.
-- `getSeconds()`.
-- `padStart()`.
-- `querySelectorAll()`.
-- `classList.add()`.
-- `classList.remove()`.
+- HTML: Xây dựng cấu trúc trang web.
+- CSS: Thiết kế giao diện đồng hồ.
+- JavaScript: Xử lý thời gian và cập nhật đồng hồ.
+- setInterval(): Tự động cập nhật đồng hồ mỗi giây.
+- Date: Lấy thời gian hiện tại của hệ thống.
+- Math.floor(): Tách chữ số hàng chục.
+- Phép chia lấy dư (%): Tách chữ số hàng đơn vị.
 
-## 5. Cấu trúc thư mục
+## 4. Cấu trúc thư mục
 
 ```text
 ex13/
 ├── index.html
+├── README.md
 ├── css/
 │   └── style.css
 ├── js/
 │   └── script.js
-└── README.md
+└── images/
+    ├── 00.gif
+    ├── 01.gif
+    ├── ...
+    ├── 09.gif
+    └── haicham.gif
 ```
 
-## 6. Cách chạy chương trình
+## 5. Cách chạy chương trình
 
-1. Mở thư mục bài tập bằng Visual Studio Code.
-2. Mở file `index.html`.
-3. Nhấn chuột phải và chọn Open with Live Server.
-4. Quan sát đồng hồ tự động cập nhật thời gian mỗi giây.
+1. Mở thư mục ex13 bằng Visual Studio Code.
+2. Kiểm tra các ảnh GIF trong thư mục images.
+3. Mở file index.html.
+4. Chạy bằng Live Server trên trình duyệt.
 
-## 7. Kết quả
+## 6. Kết quả
 
-Hoàn thành đồng hồ điện tử hiển thị thời gian thực, có hiệu ứng dấu hai chấm nhấp nháy và lời chào thay đổi theo thời gian trong ngày.
+Trang web hiển thị đồng hồ điện tử với nền đen, các chữ số GIF, dấu hai chấm và lời chào theo giờ hệ thống.
