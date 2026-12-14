@@ -1,1 +1,26 @@
 
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# IDE
+.idea/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+
