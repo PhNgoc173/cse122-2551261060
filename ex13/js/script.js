@@ -1,84 +1,48 @@
 
-// Cac thanh LED cua tung chu so
-const bangChuSo = {
-    0: ["a", "b", "c", "d", "e", "f"],
-    1: ["b", "c"],
-    2: ["a", "b", "g", "e", "d"],
-    3: ["a", "b", "c", "d", "g"],
-    4: ["f", "g", "b", "c"],
-    5: ["a", "f", "g", "c", "d"],
-    6: ["a", "f", "g", "e", "c", "d"],
-    7: ["a", "b", "c"],
-    8: ["a", "b", "c", "d", "e", "f", "g"],
-    9: ["a", "b", "c", "d", "f", "g"]
-};
-
-// Tao cac thanh LED cho moi chu so
-function taoChuSo() {
-    const cacChuSo = document.querySelectorAll(".chu-so");
-
-    cacChuSo.forEach(chuSo => {
-        const cacThanh = ["a", "b", "c", "d", "e", "f", "g"];
-
-        cacThanh.forEach(tenThanh => {
-            const thanh = document.createElement("div");
-
-            thanh.className = "thanh " + tenThanh;
-
-            chuSo.appendChild(thanh);
-        });
-    });
+function hienThiSo(id, so) {
+    let anh = document.getElementById(id);
+    anh.src = "images/" + so + ".gif";
 }
 
-// Hien thi mot chu so
-function hienThiChuSo(element, giaTri) {
-    const cacThanh = element.querySelectorAll(".thanh");
-
-    cacThanh.forEach(thanh => {
-        thanh.classList.remove("bat");
-    });
-
-    const cacThanhBat = bangChuSo[giaTri];
-
-    cacThanh.forEach(thanh => {
-        if (cacThanhBat.includes(thanh.classList[1])) {
-            thanh.classList.add("bat");
-        }
-    });
-}
-
-// Hien thi dong ho
 function capNhatDongHo() {
-    const now = new Date();
+    let thoiGian = new Date();
 
-    const gio = String(now.getHours()).padStart(2, "0");
-    const phut = String(now.getMinutes()).padStart(2, "0");
-    const giay = String(now.getSeconds()).padStart(2, "0");
+    let gio = thoiGian.getHours();
+    let phut = thoiGian.getMinutes();
+    let giay = thoiGian.getSeconds();
 
-    const thoiGian = gio + phut + giay;
+    // Tach chu so hang chuc va hang don vi
+    let gio1 = Math.floor(gio / 10);
+    let gio2 = gio % 10;
 
-    const cacChuSo = document.querySelectorAll(".chu-so");
+    let phut1 = Math.floor(phut / 10);
+    let phut2 = phut % 10;
 
-    cacChuSo.forEach((chuSo, index) => {
-        hienThiChuSo(chuSo, thoiGian[index]);
-    });
+    let giay1 = Math.floor(giay / 10);
+    let giay2 = giay % 10;
 
-    // Cap nhat loi chao
-    const loiChao = document.getElementById("loi-chao");
-    const gioHienTai = now.getHours();
+    // Hien thi cac chu so
+    hienThiSo("hour1", String(gio1).padStart(2, "0"));
+    hienThiSo("hour2", String(gio2).padStart(2, "0"));
 
-    if (gioHienTai >= 5 && gioHienTai < 12) {
-        loiChao.textContent = "Chào buổi sáng";
-    } else if (gioHienTai >= 12 && gioHienTai < 18) {
-        loiChao.textContent = "Chào buổi chiều";
+    hienThiSo("minute1", String(phut1).padStart(2, "0"));
+    hienThiSo("minute2", String(phut2).padStart(2, "0"));
+
+    hienThiSo("second1", String(giay1).padStart(2, "0"));
+    hienThiSo("second2", String(giay2).padStart(2, "0"));
+
+    // Loi chao theo gio
+    let loiChao = document.getElementById("greeting");
+
+    if (gio >= 5 && gio < 12) {
+        loiChao.innerHTML = "Chào buổi sáng";
+    } else if (gio >= 12 && gio < 18) {
+        loiChao.innerHTML = "Chào buổi chiều";
     } else {
-        loiChao.textContent = "Chào buổi tối";
+        loiChao.innerHTML = "Chào buổi tối";
     }
 }
 
-// Khoi tao dong ho
-taoChuSo();
+// Cap nhat dong ho moi giay
 capNhatDongHo();
-
-// Cap nhat moi giay
 setInterval(capNhatDongHo, 1000);

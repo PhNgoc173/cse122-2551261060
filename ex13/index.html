@@ -4,41 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bài 13 - Đồng hồ điện tử</title>
+    <title>Đồng hồ điện tử</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <main class="khung-dong-ho">
+    <div class="container">
+        <div class="clock">
+            <img id="hour1" src="images/00.gif" alt="Giờ">
+            <img id="hour2" src="images/00.gif" alt="Giờ">
 
-        <section class="dong-ho" id="dong-ho">
+            <img class="colon" src="images/haicham.gif" alt=":">
 
-            <div class="nhom-so" id="gio">
-                <div class="chu-so"></div>
-                <div class="chu-so"></div>
-            </div>
+            <img id="minute1" src="images/00.gif" alt="Phút">
+            <img id="minute2" src="images/00.gif" alt="Phút">
 
-            <div class="dau-hai-cham">:</div>
+            <img class="colon" src="images/haicham.gif" alt=":">
 
-            <div class="nhom-so" id="phut">
-                <div class="chu-so"></div>
-                <div class="chu-so"></div>
-            </div>
+            <img id="second1" src="images/00.gif" alt="Giây">
+            <img id="second2" src="images/00.gif" alt="Giây">
+        </div>
 
-            <div class="dau-hai-cham">:</div>
-
-            <div class="nhom-so" id="giay">
-                <div class="chu-so"></div>
-                <div class="chu-so"></div>
-            </div>
-
-        </section>
-
-        <section class="khung-loi-chao">
-            <p id="loi-chao">Chào buổi sáng</p>
-        </section>
-
-    </main>
+        <div class="greeting">
+            <p id="greeting">Chào buổi sáng</p>
+        </div>
+    </div>
 
     <script src="js/script.js"></script>
 </body>
