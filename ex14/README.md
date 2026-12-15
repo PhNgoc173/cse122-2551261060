@@ -23,6 +23,8 @@ Xây dựng trang web chuyên đề giới thiệu 6 kỳ quan thiên nhiên n�
 ```text
 ex14/
 ├── index.html
+├── js/
+    ├── script.js
 ├── README.md
 └── images/
     ├── 1-vinh-ha-long.jpg
