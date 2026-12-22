@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <form class="the-dk" novalidate>
+    <h1>Đăng ký tài khoản</h1>
+    <p class="mo-ta">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+
+    <div class="nhom">
+      <label for="hoTen">Họ và tên</label>
+      <input type="text" id="hoTen" placeholder="Nguyễn Văn An">
+      <div class="tb" id="tbHoTen"></div>
+    </div>
+
+    <div class="nhom">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="an.nv@tlu.edu.vn">
+      <div class="tb" id="tbEmail"></div>
+    </div>
+
+    <div class="nhom">
+      <label for="matKhau">Mật khẩu</label>
+      <input type="password" id="matKhau">
+      <div class="tb" id="tbMatKhau"></div>
+    </div>
+
+    <div class="nhom">
+      <label for="xacNhan">Xác nhận mật khẩu</label>
+      <input type="password" id="xacNhan">
+      <div class="tb" id="tbXacNhan"></div>
+    </div>
+
+    <button type="submit">Đăng ký</button>
+  </form>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
