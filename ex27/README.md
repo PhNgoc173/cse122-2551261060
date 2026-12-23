@@ -32,3 +32,9 @@ ex27/
 ## Cách chạy
 1. Đặt 3 ảnh `2-son-doong.jpg`, `5-mekong.jpg`, `6-phong-nha.jpg` vào thư mục `ex27/images/`.
 2. Mở tệp `index.html` bằng trình duyệt web (qua Live Server hoặc HTTP server để chạy ES module).
+
+## Ảnh demo
+![Demo Bài 27](demo.png)
+
+## Tác giả
+- Họ và tên: Phạm Quốc Tiến
