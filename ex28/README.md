@@ -49,7 +49,7 @@ ex28/
 
 ## 5. How to Run
 
-1. Mở repository `cse122-2551261075` bằng Visual Studio Code.
+1. Mở repository `cse122-2551261060` bằng Visual Studio Code.
 2. Mở thư mục `ex28`.
 3. Mở file `index.html`.
 4. Nhấn chuột phải và chọn **Open with Live Server**.
