@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 20: Phòng thí nghiệm hiệu ứng ảnh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="ung-dung">
+    <div class="khung-anh">
+      <img id="anh" src="images/hoahong.gif" alt="Hoa hồng" class="fx-gray">
+      <p class="chu-nghe-thuat">Special For You</p>
+    </div>
+
+    <div class="thanh-nut" id="thanhNut">
+      <button type="button" class="active" data-fx="fx-gray">Gray</button>
+      <button type="button" data-fx="fx-xray">Xray</button>
+      <button type="button" data-fx="fx-invert">Invert</button>
+      <button type="button" data-fx="fx-fliph">FlipH</button>
+      <button type="button" data-fx="fx-flipv">FlipV</button>
+      <button type="button" data-fx="fx-glow">Glow</button>
+      <button type="button" data-fx="fx-shadow">Shadow</button>
+      <button type="button" data-fx="fx-bold-shadow">Bold Shadow</button>
+      <button type="button" data-fx="fx-drop-shadow">DropShadow</button>
+      <button type="button" data-fx="fx-blur">Blur</button>
+      <button type="button" data-fx="fx-wave">Wave</button>
+      <button type="button" data-fx="fx-mask">Mask</button>
+      <button type="button" data-fx="fx-alpha">Alpha</button>
+    </div>
+  </main>
+
+  <svg width="0" height="0" style="position: absolute;">
+    <defs>
+      <filter id="song">
+        <feTurbulence type="fractalNoise" baseFrequency="0.02 0.08" numOctaves="2" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="10" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
