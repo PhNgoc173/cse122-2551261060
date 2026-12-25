@@ -40,4 +40,6 @@ ex22/
 
 ## 6. Interface Screenshot
 
-![Giao diện bài tập 22](demo.png)
+![Giao diện bài tập 22 light theme](demo1.png)
+
+![Giao diện bài tập 22 dark theme](demo2.png)
