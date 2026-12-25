@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0b0e11;
+  font-family: Arial, sans-serif;
+  padding: 24px 16px;
+}
+
+.ung-dung {
+  max-width: 760px;
+  width: 100%;
+  text-align: center;
+}
+
+.khung-anh {
+  background-color: #1c2226;
+  border-radius: 12px;
+  padding: 28px 20px;
+  margin-bottom: 20px;
+  border: 1px solid #2b343b;
+}
+
+.khung-anh img {
+  max-width: 260px;
+  width: 100%;
+  display: block;
+  margin: 0 auto 16px;
+  transition: filter 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
+}
+
+.chu-nghe-thuat {
+  font-size: 24px;
+  font-style: italic;
+  font-weight: bold;
+  background: linear-gradient(90deg, #f59e0b, #fde047, #d97706);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.thanh-nut button {
+  background-color: #1c2226;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.thanh-nut button.active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* 13 hiệu ứng */
+.fx-gray {
+  filter: grayscale(1);
+}
+
+.fx-xray {
+  filter: grayscale(1) invert(1);
+}
+
+.fx-invert {
+  filter: invert(1);
+}
+
+.fx-fliph {
+  transform: scaleX(-1);
+}
+
+.fx-flipv {
+  transform: scaleY(-1);
+}
+
+.fx-glow {
+  filter: drop-shadow(0 0 12px #fde047);
+}
+
+.fx-shadow {
+  filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.8));
+}
+
+.fx-bold-shadow {
+  filter: drop-shadow(10px 10px 0 #000000);
+}
+
+.fx-drop-shadow {
+  filter: drop-shadow(4px 4px 10px rgba(255, 255, 255, 0.45));
+}
+
+.fx-blur {
+  filter: blur(4px);
+}
+
+.fx-wave {
+  filter: url(#song);
+}
+
+.fx-mask {
+  filter: brightness(0) invert(1);
+}
+
+.fx-alpha {
+  opacity: 0.45;
+}
